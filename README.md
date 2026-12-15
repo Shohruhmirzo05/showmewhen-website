@@ -19,4 +19,10 @@ The two HTML pages share `style.css` and `favicon.svg`. Contact links use show.m
 
 ## Deployment status
 
-Hosting and DNS setup in progress on December 15, 2026.
+Source pushed and GitHub Pages deployment succeeded on December 15, 2026.
+
+GoDaddy DNS has been configured for GitHub Pages, including the apex domain and the www address.
+
+DNS propagation, domain ownership verification, and HTTPS certificate provisioning are pending. The .app domain requires HTTPS. Finish in https://github.com/Shohruhmirzo05/showmewhen-website/settings/pages by checking DNS again and enabling Enforce HTTPS when available. Complete ownership verification at https://github.com/settings/pages_verified_domains/showmewhen.app.
+
+Local asset/link checks passed. Browser visual QA is pending a valid HTTPS certificate. No GoDaddy hosting or paid hosting plan was purchased.
