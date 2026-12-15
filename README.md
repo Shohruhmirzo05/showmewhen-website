@@ -23,6 +23,6 @@ Source pushed and GitHub Pages deployment succeeded on December 15, 2026.
 
 GoDaddy DNS has been configured for GitHub Pages, including the apex domain and the www address.
 
-DNS propagation, domain ownership verification, and HTTPS certificate provisioning are pending. The .app domain requires HTTPS. Finish in https://github.com/Shohruhmirzo05/showmewhen-website/settings/pages by checking DNS again and enabling Enforce HTTPS when available. Complete ownership verification at https://github.com/settings/pages_verified_domains/showmewhen.app.
+Domain ownership is verified in the GitHub account. Public DNS answers for the apex and www address match the configured host. GitHub HTTPS certificate provisioning is pending. The .app domain requires HTTPS. Finish in https://github.com/Shohruhmirzo05/showmewhen-website/settings/pages by checking DNS again and enabling Enforce HTTPS when available.
 
 Local asset/link checks passed. Browser visual QA is pending a valid HTTPS certificate. No GoDaddy hosting or paid hosting plan was purchased.
